@@ -13,7 +13,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 // Handle form submission
 app.post('/submit', async (req, res) => {
     try {
-        const response = await fetch('http://backend:8000/submit', {
+        const response = await fetch('http://localhost:8000/submit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(req.body)
